@@ -36,3 +36,7 @@ npm run build
 ## Recommended next work
 
 Freeze the product name and user roles, define the backend/data model, replace sample data with authorized persistence, add authentication and tests, and document why `sanjana-code` is the default branch.
+
+## Complete project guide
+
+For a detailed, repository-specific explanation of product purpose, intended users, workflows, technical architecture, implementation status, validation, data/security boundaries and future milestones, read the [**Project Handbook**](docs/PROJECT_HANDBOOK.md). The handbook is a documentation assessment, not a certification of live features.
